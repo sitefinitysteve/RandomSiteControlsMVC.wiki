@@ -1,5 +1,3 @@
-# Tabstrip
-
 ## Change Theme
 * Open /Sitefinity/Administration/Settings/Advanced/SitefinitySteveMVC 
 * Enter Bootstrap or Kendo
