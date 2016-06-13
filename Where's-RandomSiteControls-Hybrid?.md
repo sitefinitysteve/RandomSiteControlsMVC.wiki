@@ -3,3 +3,6 @@ RandomSiteControls was created way back when SF4 was released, I threw as many R
 
 ## Can we use both?
 Nope, namespace conflicts exist with the extensions, it's one or the other sorry.
+
+## Where are the older versions?
+You can still find them on my site [here](https://dev.sitefinitysteve.com/downloads/randomsitecontrols) or you can just go fork and download the repo yourself [here](https://github.com/sitefinitysteve/RandomSiteControls)
