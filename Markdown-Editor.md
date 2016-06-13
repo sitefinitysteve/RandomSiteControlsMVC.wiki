@@ -1,4 +1,4 @@
-# Markdown Editor
+[Why markdown?](http://readwrite.com/2012/04/17/why-you-need-to-learn-markdown/)
 
 ## Usage
 - Drop on page, click edit
