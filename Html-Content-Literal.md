@@ -1,5 +1,4 @@
-# Html Content Literal
-This widget is for the times where 
+This widget is for the times where you just want un-wysiwyg gimped html
 
 ## Usage
 - Drop on page, click edit
