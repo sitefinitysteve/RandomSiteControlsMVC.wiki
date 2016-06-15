@@ -21,3 +21,6 @@ In the config widget options tab, set the "Key", then in each tab set it's value
 * Enter your new theme name (no spaces)... example: Foundation
 * In ~\MVC\Views\TabStrip create the file of the same name.  Example ~\MVC\Views\TabStrip\Foundation.cshtml
 * Checkout the existing kendo or bootstrap templates and scripts to get an idea on what to do.
+
+### How to Migrate
+[![Migrating a Tabstrip to RandomSiteControlsMVC ](https://img.youtube.com/vi/KUbSG5CiLAc/0.jpg)](https://www.youtube.com/watch?v=KUbSG5CiLAc)
