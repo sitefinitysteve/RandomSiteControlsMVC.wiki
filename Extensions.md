@@ -2,19 +2,24 @@
 ## SFSHtml
 ### EnhanceRaw
 
-Provides detection and resolution for Sitefinity Document and Image links generated from RadEditor content.  Will resolve the content items, and feed them into external cshtml views (You need to manually create these files for this to work)
+Currently content added to the Sitefinity\Kendo editors renders out only as links or raw images, it just parses urls.  This extension provides detection and resolution for Sitefinity Document and Images generated from RadEditor content. This will allow you to define how they render externally in a cshtml file.
 
+**Default file locations:**
 * ~/ResourcePackages/YourTheme/Mvc/Views/Image/Image.Inline.cshtml
 * ~/ResourcePackages/YourTheme/Mvc/Views/Document/DocumentLink.Inline.cshtml
 
+_You need to manually create these files for this to work_
 
-Usage:
+**Usage:**
+
 ``` Html
 <div>
 @SFSHtml.EnhanceRaw(Model.Item.Fields.Content)
 </div>
 ```
-Or you can optionally define custom views instead of the convention
+
+**Or you can optionally define custom views instead of the convention**
+
 ``` Html
 <div>
 @SFSHtml.EnhanceRaw(Model.Item.Fields.Content, "/Views/Image/Image.Inline.cshtml", "/Views/Document/DocumentLink.Inline.cshtml")
