@@ -17,3 +17,4 @@ Adds a custom CONFIGURABLE google map to your page
 
 ## Troubleshooting
 * No map appears: Takes about 5-10 minutes for the google credientials to work on the configured domain, please go check to make sure you added it properly in Step 1 (no typos, etc)
+* Open your developer console, google sends along error messages
