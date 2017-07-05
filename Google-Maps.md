@@ -1,5 +1,6 @@
 ## About
 Adds a custom CONFIGURABLE google map to your page
+
 [Video Demo](https://youtu.be/8bJjfeTPl84)
 
 ## Setup
