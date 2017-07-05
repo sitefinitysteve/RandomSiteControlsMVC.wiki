@@ -9,9 +9,13 @@ Adds a custom CONFIGURABLE google map to your page
 * Choose Http (referrers)
 * Add your domain (wildcards accepted) ** IMPORTANT **
 * Save
-* Copy the key for step 2
+* Copy the key for step 3
 
-### Step 2: Add it to your backend configuration
+### Step 2: 
+* Enable the Google maps\geocoding APIs
+* https://console.developers.google.com/apis/api/geocoding_backend?project=_
+
+### Step 3: Add it to your backend configuration
 * /Sitefinity/Administration/Settings/Advanced/SitefinitySteveMvc
 * Save
 
