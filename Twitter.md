@@ -23,3 +23,9 @@ This widget uses TweepSharp
 * /RestApi/sfs/twitter/list/retweets?take=10&format=json
 * /RestApi/sfs/twitter/list/user/{ScreenName}?take=10&format=json
 * /RestApi/sfs/twitter/list/mentions?take=10&format=json
+
+## Live preview
+[[https://github.com/sitefinitysteve/RandomSiteControlsMVC/blob/master/MVC/Views/Twitter/Demo/TweetWidget%20-%20Live%20Page.PNG|alt=live]]
+
+## Designtime
+[[https://github.com/sitefinitysteve/RandomSiteControlsMVC/blob/master/MVC/Views/Twitter/Demo/TweetWidget%20-%20DesignMode.PNG|alt=design]]
