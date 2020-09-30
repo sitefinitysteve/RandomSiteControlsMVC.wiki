@@ -13,8 +13,9 @@ Adds a custom CONFIGURABLE google map to your page
 * Save
 * Copy the key for step 3
 
-### Step 2: 
-* Enable the Google maps\geocoding APIs
+### Step 2: *IMPORTANT*
+* Enable the Google maps Javascript API
+* Enable the Geocoding API
 * https://console.developers.google.com/apis/api/geocoding_backend?project=_
 
 ### Step 3: Add it to your backend configuration
